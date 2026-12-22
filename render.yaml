@@ -3,7 +3,7 @@ services:
     name: bidbengaluru
     env: python
     plan: free
-    buildCommand: pip install -r requirements.txt && python -m playwright install chromium --with-deps && python -m scripts.seed_db
+    buildCommand: pip install -r requirements.txt
     startCommand: uvicorn server.main:app --host 0.0.0.0 --port $PORT
     envVars:
       - key: APP_NAME
