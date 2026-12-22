@@ -1,0 +1,16 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.git/
+.gitignore
+*.db-shm
+*.db-wal
+logs/*.log
+README.md
+.vscode/
+.idea/
+test_*.py
